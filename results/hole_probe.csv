@@ -1,0 +1,13 @@
+kind,text,ratio
+ring (loop captions),,1.0
+nearest real COCO caption,A cat that is looking at a television screen.,0.8475343186626493
+nearest real COCO caption,A cat looking at another cat on the television.,0.859254035366752
+nearest real COCO caption,a cat that is looking into a window,0.9052275113843612
+probe sentence,A cat watching television in front of a mirror.,0.6919741573554353
+probe sentence,A cat looking at a television reflected in a mirror.,0.8240116538859428
+probe sentence,"A television, a cat and a mirror in a room.",0.7811448475422129
+probe sentence,A cat.,1.2056708973350467
+probe sentence,A television in a room.,1.0393697942341642
+probe sentence,A mirror in a bathroom.,1.3328272023870031
+probe sentence,A plate of food on a table.,1.5381976309548657
+probe sentence,A dog playing frisbee in a park.,2.091419325526973

@@ -1,0 +1,15 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "device": "mps",
+  "image_seconds": 30.2,
+  "text_seconds": 17.8,
+  "img_shape": [
+    5000,
+    512
+  ],
+  "txt_shape": [
+    5000,
+    5,
+    512
+  ]
+}

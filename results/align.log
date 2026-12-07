@@ -1,0 +1,25 @@
+seed 0 epoch_0 (epoch 0): R@1 0.002 kNN@10 0.324 D0 27.91 H0-W 29.95 (6s)
+seed 0 epoch_1 (epoch 1): R@1 0.260 kNN@10 0.403 D0 31.36 H0-W 43.82 (7s)
+seed 0 epoch_3 (epoch 3): R@1 0.346 kNN@10 0.432 D0 27.04 H0-W 17.44 (8s)
+    PH align_s0_ep10_img: 0.0s, H1 bars=845
+    PH align_s0_ep10_txt: 0.1s, H1 bars=831
+seed 0 epoch_10 (epoch 10): R@1 0.358 kNN@10 0.408 D0 25.83 H0-W 16.09 (9s)
+    PH align_s0_ep40_img: 0.1s, H1 bars=1388
+    PH align_s0_ep40_txt: 0.1s, H1 bars=1162
+seed 0 epoch_40 (epoch 40): R@1 0.314 kNN@10 0.310 D0 24.24 H0-W 25.68 (13s)
+    PH align_s0_epbest_img: 0.0s, H1 bars=1102
+    PH align_s0_epbest_txt: 0.1s, H1 bars=966
+seed 0 best_val (epoch 20): R@1 0.354 kNN@10 0.353 D0 25.63 H0-W 26.64 (16s)
+    PH align_s1_ep0_img: 0.0s, H1 bars=670
+    PH align_s1_ep0_txt: 0.0s, H1 bars=720
+seed 1 epoch_0 (epoch 0): R@1 0.004 kNN@10 0.332 D0 29.46 H0-W 32.00 (20s)
+    PH align_s1_epbest_img: 0.0s, H1 bars=969
+    PH align_s1_epbest_txt: 0.1s, H1 bars=905
+seed 1 best_val (epoch 13): R@1 0.362 kNN@10 0.380 D0 25.62 H0-W 22.55 (22s)
+    PH align_s2_ep0_img: 0.0s, H1 bars=606
+    PH align_s2_ep0_txt: 0.0s, H1 bars=723
+seed 2 epoch_0 (epoch 0): R@1 0.002 kNN@10 0.330 D0 28.36 H0-W 32.95 (25s)
+    PH align_s2_epbest_img: 0.1s, H1 bars=1084
+    PH align_s2_epbest_txt: 0.2s, H1 bars=988
+seed 2 best_val (epoch 19): R@1 0.338 kNN@10 0.358 D0 24.81 H0-W 27.05 (28s)
+done in 28s

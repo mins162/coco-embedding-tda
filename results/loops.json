@@ -1,0 +1,2439 @@
+[
+ {
+  "space": "R",
+  "rank": 0,
+  "birth": 0.8248443007469177,
+  "death": 0.9354978799819946,
+  "persistence": 0.1106535792350769,
+  "nodes": [
+   {
+    "index": 463,
+    "image_id": 534394,
+    "file_name": "000000534394.jpg",
+    "supercategory": "animal",
+    "caption": "A herd of sheep moving up over a wall to a field from a sidewalk."
+   },
+   {
+    "index": 443,
+    "image_id": 512648,
+    "file_name": "000000512648.jpg",
+    "supercategory": "animal",
+    "caption": "A brown cow under a tree in a grassy area."
+   },
+   {
+    "index": 461,
+    "image_id": 530470,
+    "file_name": "000000530470.jpg",
+    "supercategory": "vehicle",
+    "caption": "A field full of people flying kites in a cloudy blue sky."
+   },
+   {
+    "index": 142,
+    "image_id": 168619,
+    "file_name": "000000168619.jpg",
+    "supercategory": "outdoor",
+    "caption": "A road traveling along a field under a cloudy sky."
+   },
+   {
+    "index": 282,
+    "image_id": 343315,
+    "file_name": "000000343315.jpg",
+    "supercategory": "outdoor",
+    "caption": "A red fire hydrant sitting on a patch of green grass."
+   },
+   {
+    "index": 32,
+    "image_id": 38048,
+    "file_name": "000000038048.jpg",
+    "supercategory": "outdoor",
+    "caption": "A red fire hydrant on a city sidewalk."
+   },
+   {
+    "index": 394,
+    "image_id": 458325,
+    "file_name": "000000458325.jpg",
+    "supercategory": "vehicle",
+    "caption": "A person on a skateboard rides down the road."
+   },
+   {
+    "index": 482,
+    "image_id": 563702,
+    "file_name": "000000563702.jpg",
+    "supercategory": "vehicle",
+    "caption": "A fire fire truck parked in a parking lot."
+   },
+   {
+    "index": 153,
+    "image_id": 178618,
+    "file_name": "000000178618.jpg",
+    "supercategory": "animal",
+    "caption": "A dust cloud has formed in front of an elephant."
+   },
+   {
+    "index": 82,
+    "image_id": 97230,
+    "file_name": "000000097230.jpg",
+    "supercategory": "animal",
+    "caption": "Two elephants are eating some leaves by the road."
+   },
+   {
+    "index": 369,
+    "image_id": 433374,
+    "file_name": "000000433374.jpg",
+    "supercategory": "animal",
+    "caption": "A herd of elephants walking along a river and a rocky hillside."
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 1,
+  "birth": 0.8622437715530396,
+  "death": 0.962786853313446,
+  "persistence": 0.1005430817604065,
+  "nodes": [
+   {
+    "index": 270,
+    "image_id": 322829,
+    "file_name": "000000322829.jpg",
+    "supercategory": "outdoor",
+    "caption": "A white meta bench next to a patch of grass."
+   },
+   {
+    "index": 381,
+    "image_id": 443844,
+    "file_name": "000000443844.jpg",
+    "supercategory": "person",
+    "caption": "A man riding a skateboard on top of a wooden bench."
+   },
+   {
+    "index": 58,
+    "image_id": 68628,
+    "file_name": "000000068628.jpg",
+    "supercategory": "person",
+    "caption": "Guy jumps off the steps doing a flip trick with his skateboard"
+   },
+   {
+    "index": 69,
+    "image_id": 81988,
+    "file_name": "000000081988.jpg",
+    "supercategory": "person",
+    "caption": "Four kids sitting on surfboards with man in background."
+   },
+   {
+    "index": 2,
+    "image_id": 2261,
+    "file_name": "000000002261.jpg",
+    "supercategory": "person",
+    "caption": "A man on a blue raft attempting to catch a ride on a large wave."
+   },
+   {
+    "index": 183,
+    "image_id": 221017,
+    "file_name": "000000221017.jpg",
+    "supercategory": "animal",
+    "caption": "A rooster is walking on a grassy beach."
+   },
+   {
+    "index": 170,
+    "image_id": 197870,
+    "file_name": "000000197870.jpg",
+    "supercategory": "outdoor",
+    "caption": "a small chicken is standing by a bench"
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 2,
+  "birth": 0.753133237361908,
+  "death": 0.8445438146591187,
+  "persistence": 0.0914105772972107,
+  "nodes": [
+   {
+    "index": 307,
+    "image_id": 365766,
+    "file_name": "000000365766.jpg",
+    "supercategory": "appliance",
+    "caption": "A kitchen area with a stove, sink and microwave."
+   },
+   {
+    "index": 327,
+    "image_id": 384661,
+    "file_name": "000000384661.jpg",
+    "supercategory": "appliance",
+    "caption": "An oven with a stove, pots and utensils, and a refrigerator next to it."
+   },
+   {
+    "index": 475,
+    "image_id": 552775,
+    "file_name": "000000552775.jpg",
+    "supercategory": "appliance",
+    "caption": "A man pokes his head in front of an oven open to baking cookies."
+   },
+   {
+    "index": 435,
+    "image_id": 506178,
+    "file_name": "000000506178.jpg",
+    "supercategory": "person",
+    "caption": "Blurry image of men in living room playing a stand-up video game."
+   },
+   {
+    "index": 425,
+    "image_id": 489764,
+    "file_name": "000000489764.jpg",
+    "supercategory": "person",
+    "caption": "A woman and a man playing a video game in the living room"
+   },
+   {
+    "index": 291,
+    "image_id": 350679,
+    "file_name": "000000350679.jpg",
+    "supercategory": "person",
+    "caption": "A newly married couple cutting up a giant hot dog cake."
+   },
+   {
+    "index": 61,
+    "image_id": 75612,
+    "file_name": "000000075612.jpg",
+    "supercategory": "person",
+    "caption": "Small group with hand held video controllers interacting with out of frame screen."
+   },
+   {
+    "index": 94,
+    "image_id": 114907,
+    "file_name": "000000114907.jpg",
+    "supercategory": "person",
+    "caption": "A lady explains the process of milking a cow."
+   },
+   {
+    "index": 242,
+    "image_id": 290248,
+    "file_name": "000000290248.jpg",
+    "supercategory": "person",
+    "caption": "A crowd of people standing in the middle of a street."
+   },
+   {
+    "index": 231,
+    "image_id": 280710,
+    "file_name": "000000280710.jpg",
+    "supercategory": "person",
+    "caption": "A group of people walking down a city street near a bus."
+   },
+   {
+    "index": 144,
+    "image_id": 169996,
+    "file_name": "000000169996.jpg",
+    "supercategory": "vehicle",
+    "caption": "Men on bikes riding alongside a car on the street"
+   },
+   {
+    "index": 485,
+    "image_id": 565563,
+    "file_name": "000000565563.jpg",
+    "supercategory": "vehicle",
+    "caption": "Many cars are parked along the sidewalk of a narrow street."
+   },
+   {
+    "index": 59,
+    "image_id": 72852,
+    "file_name": "000000072852.jpg",
+    "supercategory": "vehicle",
+    "caption": "A dilapidated bicycle frame underneath a Pedestrian Zone Sign."
+   },
+   {
+    "index": 11,
+    "image_id": 12280,
+    "file_name": "000000012280.jpg",
+    "supercategory": "person",
+    "caption": "An airport with a woman carrying a piece of luggage."
+   },
+   {
+    "index": 465,
+    "image_id": 536947,
+    "file_name": "000000536947.jpg",
+    "supercategory": "appliance",
+    "caption": "An abandoned refrigerator next to a building with a window."
+   },
+   {
+    "index": 400,
+    "image_id": 462629,
+    "file_name": "000000462629.jpg",
+    "supercategory": "appliance",
+    "caption": "A number of vintage refrigerators and freezers sitting outdoors."
+   },
+   {
+    "index": 51,
+    "image_id": 57238,
+    "file_name": "000000057238.jpg",
+    "supercategory": "appliance",
+    "caption": "A white refrigerator freezer sitting inside of a kitchen."
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 3,
+  "birth": 0.766145646572113,
+  "death": 0.8504947423934937,
+  "persistence": 0.08434909582138062,
+  "nodes": [
+   {
+    "index": 114,
+    "image_id": 143961,
+    "file_name": "000000143961.jpg",
+    "supercategory": "person",
+    "caption": "A group of people standing and sitting on top of a field."
+   },
+   {
+    "index": 116,
+    "image_id": 145597,
+    "file_name": "000000145597.jpg",
+    "supercategory": "person",
+    "caption": "A group of woman sitting around at a picnic."
+   },
+   {
+    "index": 405,
+    "image_id": 468332,
+    "file_name": "000000468332.jpg",
+    "supercategory": "person",
+    "caption": "The man is holding the child and lighting the candle."
+   },
+   {
+    "index": 192,
+    "image_id": 231879,
+    "file_name": "000000231879.jpg",
+    "supercategory": "person",
+    "caption": "A woman holding a birthday cake with one candle near a man with a baby in his lap."
+   },
+   {
+    "index": 425,
+    "image_id": 489764,
+    "file_name": "000000489764.jpg",
+    "supercategory": "person",
+    "caption": "A woman and a man playing a video game in the living room"
+   },
+   {
+    "index": 291,
+    "image_id": 350679,
+    "file_name": "000000350679.jpg",
+    "supercategory": "person",
+    "caption": "A newly married couple cutting up a giant hot dog cake."
+   },
+   {
+    "index": 61,
+    "image_id": 75612,
+    "file_name": "000000075612.jpg",
+    "supercategory": "person",
+    "caption": "Small group with hand held video controllers interacting with out of frame screen."
+   },
+   {
+    "index": 94,
+    "image_id": 114907,
+    "file_name": "000000114907.jpg",
+    "supercategory": "person",
+    "caption": "A lady explains the process of milking a cow."
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 4,
+  "birth": 0.7997049689292908,
+  "death": 0.8831682205200195,
+  "persistence": 0.08346325159072876,
+  "nodes": [
+   {
+    "index": 489,
+    "image_id": 568981,
+    "file_name": "000000568981.jpg",
+    "supercategory": "person",
+    "caption": "a man that is taking a picture of a little boy"
+   },
+   {
+    "index": 395,
+    "image_id": 459153,
+    "file_name": "000000459153.jpg",
+    "supercategory": "outdoor",
+    "caption": "A young male sitting on a park bench typing on a laptop."
+   },
+   {
+    "index": 406,
+    "image_id": 468501,
+    "file_name": "000000468501.jpg",
+    "supercategory": "person",
+    "caption": "A group of women playing video games together"
+   },
+   {
+    "index": 88,
+    "image_id": 106389,
+    "file_name": "000000106389.jpg",
+    "supercategory": "furniture",
+    "caption": "A tabby cat siting on an orange chair"
+   },
+   {
+    "index": 13,
+    "image_id": 14007,
+    "file_name": "000000014007.jpg",
+    "supercategory": "appliance",
+    "caption": "A cat stands on top of a blue electric device."
+   },
+   {
+    "index": 229,
+    "image_id": 277584,
+    "file_name": "000000277584.jpg",
+    "supercategory": "outdoor",
+    "caption": "A cat outside looking through a window."
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 5,
+  "birth": 0.788897693157196,
+  "death": 0.8688248991966248,
+  "persistence": 0.07992720603942871,
+  "nodes": [
+   {
+    "index": 426,
+    "image_id": 489924,
+    "file_name": "000000489924.jpg",
+    "supercategory": "person",
+    "caption": "A girl on top of skate board on a street."
+   },
+   {
+    "index": 161,
+    "image_id": 187585,
+    "file_name": "000000187585.jpg",
+    "supercategory": "person",
+    "caption": "a young man is on his skateboard doing a trick"
+   },
+   {
+    "index": 182,
+    "image_id": 218439,
+    "file_name": "000000218439.jpg",
+    "supercategory": "person",
+    "caption": "A man laying on his bed looking at a phone and brushing his teeth"
+   },
+   {
+    "index": 406,
+    "image_id": 468501,
+    "file_name": "000000468501.jpg",
+    "supercategory": "person",
+    "caption": "A group of women playing video games together"
+   },
+   {
+    "index": 493,
+    "image_id": 572900,
+    "file_name": "000000572900.jpg",
+    "supercategory": "person",
+    "caption": "A man holding a white frisbee in his right hand."
+   },
+   {
+    "index": 32,
+    "image_id": 38048,
+    "file_name": "000000038048.jpg",
+    "supercategory": "outdoor",
+    "caption": "A red fire hydrant on a city sidewalk."
+   },
+   {
+    "index": 378,
+    "image_id": 442463,
+    "file_name": "000000442463.jpg",
+    "supercategory": "person",
+    "caption": "A kid is riding down the street on a skateboard."
+   },
+   {
+    "index": 167,
+    "image_id": 192670,
+    "file_name": "000000192670.jpg",
+    "supercategory": "person",
+    "caption": "A little league baseball player hits a ball."
+   },
+   {
+    "index": 293,
+    "image_id": 351823,
+    "file_name": "000000351823.jpg",
+    "supercategory": "person",
+    "caption": "A man holding a tennis racquet on a tennis court."
+   },
+   {
+    "index": 329,
+    "image_id": 384670,
+    "file_name": "000000384670.jpg",
+    "supercategory": "person",
+    "caption": "Two people on a blue and green tennis court."
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 6,
+  "birth": 0.7529473900794983,
+  "death": 0.8321682214736938,
+  "persistence": 0.07922083139419556,
+  "nodes": [
+   {
+    "index": 472,
+    "image_id": 546717,
+    "file_name": "000000546717.jpg",
+    "supercategory": "person",
+    "caption": "A woman sitting on a couch in front of a laptop."
+   },
+   {
+    "index": 425,
+    "image_id": 489764,
+    "file_name": "000000489764.jpg",
+    "supercategory": "person",
+    "caption": "A woman and a man playing a video game in the living room"
+   },
+   {
+    "index": 435,
+    "image_id": 506178,
+    "file_name": "000000506178.jpg",
+    "supercategory": "person",
+    "caption": "Blurry image of men in living room playing a stand-up video game."
+   },
+   {
+    "index": 475,
+    "image_id": 552775,
+    "file_name": "000000552775.jpg",
+    "supercategory": "appliance",
+    "caption": "A man pokes his head in front of an oven open to baking cookies."
+   },
+   {
+    "index": 327,
+    "image_id": 384661,
+    "file_name": "000000384661.jpg",
+    "supercategory": "appliance",
+    "caption": "An oven with a stove, pots and utensils, and a refrigerator next to it."
+   },
+   {
+    "index": 151,
+    "image_id": 177935,
+    "file_name": "000000177935.jpg",
+    "supercategory": "appliance",
+    "caption": "A large white kitchen range with gold towels on the front."
+   },
+   {
+    "index": 392,
+    "image_id": 453302,
+    "file_name": "000000453302.jpg",
+    "supercategory": "appliance",
+    "caption": "A kitchen that has a tile floor, a refrigerator, a microwave, and a toaster."
+   },
+   {
+    "index": 492,
+    "image_id": 571313,
+    "file_name": "000000571313.jpg",
+    "supercategory": "furniture",
+    "caption": "A small room with different types of furniture and appliances that it makes it hard to tell what type of room it is."
+   },
+   {
+    "index": 311,
+    "image_id": 371699,
+    "file_name": "000000371699.jpg",
+    "supercategory": "furniture",
+    "caption": "A dog lays in a room with a desk and shelves of files and books."
+   },
+   {
+    "index": 12,
+    "image_id": 13923,
+    "file_name": "000000013923.jpg",
+    "supercategory": "furniture",
+    "caption": "a room that has some furniture and a table in it"
+   },
+   {
+    "index": 26,
+    "image_id": 31735,
+    "file_name": "000000031735.jpg",
+    "supercategory": "furniture",
+    "caption": "A red living room filled with furniture and two windows."
+   },
+   {
+    "index": 298,
+    "image_id": 356432,
+    "file_name": "000000356432.jpg",
+    "supercategory": "furniture",
+    "caption": "Picture of living room with modern furniture and decor"
+   },
+   {
+    "index": 179,
+    "image_id": 213422,
+    "file_name": "000000213422.jpg",
+    "supercategory": "furniture",
+    "caption": "The bed and desk in a modern hotel room"
+   },
+   {
+    "index": 223,
+    "image_id": 270883,
+    "file_name": "000000270883.jpg",
+    "supercategory": "furniture",
+    "caption": "A woman in lingerie is laying on a soft bed."
+   },
+   {
+    "index": 285,
+    "image_id": 345385,
+    "file_name": "000000345385.jpg",
+    "supercategory": "person",
+    "caption": "Young couple happily snuggling on their bed together"
+   },
+   {
+    "index": 33,
+    "image_id": 40757,
+    "file_name": "000000040757.jpg",
+    "supercategory": "furniture",
+    "caption": "A young boy laying in bed with a pacifier in his mouth"
+   }
+  ]
+ },
+ {
+  "space": "R",
+  "rank": 7,
+  "birth": 0.7880934476852417,
+  "death": 0.867035984992981,
+  "persistence": 0.07894253730773926,
+  "nodes": [
+   {
+    "index": 187,
+    "image_id": 227482,
+    "file_name": "000000227482.jpg",
+    "supercategory": "person",
+    "caption": "A young man running towards a white Frisbee."
+   },
+   {
+    "index": 236,
+    "image_id": 283520,
+    "file_name": "000000283520.jpg",
+    "supercategory": "person",
+    "caption": "Two men play around on a nature trail."
+   },
+   {
+    "index": 166,
+    "image_id": 192607,
+    "file_name": "000000192607.jpg",
+    "supercategory": "vehicle",
+    "caption": "A man standing next to a truck near a forest hillside."
+   },
+   {
+    "index": 469,
+    "image_id": 543043,
+    "file_name": "000000543043.jpg",
+    "supercategory": "vehicle",
+    "caption": "There is a red car parked next to an old bus."
+   },
+   {
+    "index": 144,
+    "image_id": 169996,
+    "file_name": "000000169996.jpg",
+    "supercategory": "vehicle",
+    "caption": "Men on bikes riding alongside a car on the street"
+   },
+   {
+    "index": 487,
+    "image_id": 566282,
+    "file_name": "000000566282.jpg",
+    "supercategory": "person",
+    "caption": "A pair of well dressed men kick a soccer ball on the sidewalk."
+   },
+   {
+    "index": 159,
+    "image_id": 185950,
+    "file_name": "000000185950.jpg",
+    "supercategory": "person",
+    "caption": "A man doing a trick on a skateboard over some steps."
+   },
+   {
+    "index": 74,
+    "image_id": 88485,
+    "file_name": "000000088485.jpg",
+    "supercategory": "person",
+    "caption": "The young man is outside playing a game of Frisbee."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 0,
+  "birth": 0.7365843653678894,
+  "death": 0.8791765570640564,
+  "persistence": 0.142592191696167,
+  "nodes": [
+   {
+    "index": 242,
+    "image_id": 290248,
+    "file_name": "000000290248.jpg",
+    "supercategory": "person",
+    "caption": "A crowd of people standing in the middle of a street."
+   },
+   {
+    "index": 276,
+    "image_id": 336232,
+    "file_name": "000000336232.jpg",
+    "supercategory": "vehicle",
+    "caption": "A city street filled with lots of traffic and people."
+   },
+   {
+    "index": 380,
+    "image_id": 443498,
+    "file_name": "000000443498.jpg",
+    "supercategory": "vehicle",
+    "caption": "A large city bus driving down a street."
+   },
+   {
+    "index": 312,
+    "image_id": 372317,
+    "file_name": "000000372317.jpg",
+    "supercategory": "vehicle",
+    "caption": "A vintage red tour bus parked on the side of the street."
+   },
+   {
+    "index": 437,
+    "image_id": 509008,
+    "file_name": "000000509008.jpg",
+    "supercategory": "vehicle",
+    "caption": "a lime and green bus parked on a grass field parking lot."
+   },
+   {
+    "index": 482,
+    "image_id": 563702,
+    "file_name": "000000563702.jpg",
+    "supercategory": "vehicle",
+    "caption": "A fire fire truck parked in a parking lot."
+   },
+   {
+    "index": 447,
+    "image_id": 515266,
+    "file_name": "000000515266.jpg",
+    "supercategory": "vehicle",
+    "caption": "A white truck parked next to a white trailer."
+   },
+   {
+    "index": 326,
+    "image_id": 384350,
+    "file_name": "000000384350.jpg",
+    "supercategory": "vehicle",
+    "caption": "a white and red plane parked on a tarmac"
+   },
+   {
+    "index": 415,
+    "image_id": 477441,
+    "file_name": "000000477441.jpg",
+    "supercategory": "vehicle",
+    "caption": "A large passenger jet sitting on top of an airport tarmac."
+   },
+   {
+    "index": 322,
+    "image_id": 379453,
+    "file_name": "000000379453.jpg",
+    "supercategory": "vehicle",
+    "caption": "An Air Force jet flying in a deep blue sky."
+   },
+   {
+    "index": 461,
+    "image_id": 530470,
+    "file_name": "000000530470.jpg",
+    "supercategory": "vehicle",
+    "caption": "A field full of people flying kites in a cloudy blue sky."
+   },
+   {
+    "index": 343,
+    "image_id": 405279,
+    "file_name": "000000405279.jpg",
+    "supercategory": "sports",
+    "caption": "Kites are flying in the sky over the water at a park."
+   },
+   {
+    "index": 470,
+    "image_id": 544811,
+    "file_name": "000000544811.jpg",
+    "supercategory": "animal",
+    "caption": "Two birds flying in the sky over a lake"
+   },
+   {
+    "index": 176,
+    "image_id": 210032,
+    "file_name": "000000210032.jpg",
+    "supercategory": "furniture",
+    "caption": "Two birds preparing to eat food off of a plate that was left on a table outside by the ocean."
+   },
+   {
+    "index": 214,
+    "image_id": 255912,
+    "file_name": "000000255912.jpg",
+    "supercategory": "furniture",
+    "caption": "Two plates full of food sitting on a table next to a bottle."
+   },
+   {
+    "index": 4,
+    "image_id": 2431,
+    "file_name": "000000002431.jpg",
+    "supercategory": "furniture",
+    "caption": "A plate on a wooden table full of bread."
+   },
+   {
+    "index": 80,
+    "image_id": 96001,
+    "file_name": "000000096001.jpg",
+    "supercategory": "indoor",
+    "caption": "A table topped with a book, umbrella and other items."
+   },
+   {
+    "index": 12,
+    "image_id": 13923,
+    "file_name": "000000013923.jpg",
+    "supercategory": "furniture",
+    "caption": "a room that has some furniture and a table in it"
+   },
+   {
+    "index": 152,
+    "image_id": 178469,
+    "file_name": "000000178469.jpg",
+    "supercategory": "electronic",
+    "caption": "An open laptop computer sitting on top of a wooden table."
+   },
+   {
+    "index": 472,
+    "image_id": 546717,
+    "file_name": "000000546717.jpg",
+    "supercategory": "person",
+    "caption": "A woman sitting on a couch in front of a laptop."
+   },
+   {
+    "index": 383,
+    "image_id": 445792,
+    "file_name": "000000445792.jpg",
+    "supercategory": "person",
+    "caption": "there is a woman sitting on a couch playing a video game"
+   },
+   {
+    "index": 425,
+    "image_id": 489764,
+    "file_name": "000000489764.jpg",
+    "supercategory": "person",
+    "caption": "A woman and a man playing a video game in the living room"
+   },
+   {
+    "index": 402,
+    "image_id": 465549,
+    "file_name": "000000465549.jpg",
+    "supercategory": "person",
+    "caption": "Two young people standing in a living room holding game controllers."
+   },
+   {
+    "index": 227,
+    "image_id": 275749,
+    "file_name": "000000275749.jpg",
+    "supercategory": "person",
+    "caption": "A group of people standing in a room."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 1,
+  "birth": 0.7371202111244202,
+  "death": 0.8766082525253296,
+  "persistence": 0.13948804140090942,
+  "nodes": [
+   {
+    "index": 241,
+    "image_id": 289960,
+    "file_name": "000000289960.jpg",
+    "supercategory": "sports",
+    "caption": "A person standing on top of a beach flying a kite."
+   },
+   {
+    "index": 22,
+    "image_id": 24027,
+    "file_name": "000000024027.jpg",
+    "supercategory": "sports",
+    "caption": "A kite flying over a city park on a windy day."
+   },
+   {
+    "index": 461,
+    "image_id": 530470,
+    "file_name": "000000530470.jpg",
+    "supercategory": "vehicle",
+    "caption": "A field full of people flying kites in a cloudy blue sky."
+   },
+   {
+    "index": 322,
+    "image_id": 379453,
+    "file_name": "000000379453.jpg",
+    "supercategory": "vehicle",
+    "caption": "An Air Force jet flying in a deep blue sky."
+   },
+   {
+    "index": 415,
+    "image_id": 477441,
+    "file_name": "000000477441.jpg",
+    "supercategory": "vehicle",
+    "caption": "A large passenger jet sitting on top of an airport tarmac."
+   },
+   {
+    "index": 326,
+    "image_id": 384350,
+    "file_name": "000000384350.jpg",
+    "supercategory": "vehicle",
+    "caption": "a white and red plane parked on a tarmac"
+   },
+   {
+    "index": 447,
+    "image_id": 515266,
+    "file_name": "000000515266.jpg",
+    "supercategory": "vehicle",
+    "caption": "A white truck parked next to a white trailer."
+   },
+   {
+    "index": 482,
+    "image_id": 563702,
+    "file_name": "000000563702.jpg",
+    "supercategory": "vehicle",
+    "caption": "A fire fire truck parked in a parking lot."
+   },
+   {
+    "index": 437,
+    "image_id": 509008,
+    "file_name": "000000509008.jpg",
+    "supercategory": "vehicle",
+    "caption": "a lime and green bus parked on a grass field parking lot."
+   },
+   {
+    "index": 448,
+    "image_id": 516143,
+    "file_name": "000000516143.jpg",
+    "supercategory": "vehicle",
+    "caption": "a green and white bus is on the street"
+   },
+   {
+    "index": 128,
+    "image_id": 155451,
+    "file_name": "000000155451.jpg",
+    "supercategory": "outdoor",
+    "caption": "a green traffic light a street some buildings and some other lights"
+   },
+   {
+    "index": 165,
+    "image_id": 190923,
+    "file_name": "000000190923.jpg",
+    "supercategory": "person",
+    "caption": "An urban street with a streetlight, one way sign, and people walking."
+   },
+   {
+    "index": 249,
+    "image_id": 295809,
+    "file_name": "000000295809.jpg",
+    "supercategory": "vehicle",
+    "caption": "Street sign painted on a road that looks like a bicycle."
+   },
+   {
+    "index": 111,
+    "image_id": 142324,
+    "file_name": "000000142324.jpg",
+    "supercategory": "person",
+    "caption": "A person on a motor bike on a street."
+   },
+   {
+    "index": 394,
+    "image_id": 458325,
+    "file_name": "000000458325.jpg",
+    "supercategory": "vehicle",
+    "caption": "A person on a skateboard rides down the road."
+   },
+   {
+    "index": 97,
+    "image_id": 117645,
+    "file_name": "000000117645.jpg",
+    "supercategory": "person",
+    "caption": "A man riding a snowboard down a snow covered slope."
+   },
+   {
+    "index": 5,
+    "image_id": 2532,
+    "file_name": "000000002532.jpg",
+    "supercategory": "person",
+    "caption": "A person standing on top of a ski covered slope."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 2,
+  "birth": 0.7342857122421265,
+  "death": 0.861319363117218,
+  "persistence": 0.12703365087509155,
+  "nodes": [
+   {
+    "index": 229,
+    "image_id": 277584,
+    "file_name": "000000277584.jpg",
+    "supercategory": "outdoor",
+    "caption": "A cat outside looking through a window."
+   },
+   {
+    "index": 23,
+    "image_id": 25560,
+    "file_name": "000000025560.jpg",
+    "supercategory": "electronic",
+    "caption": "An orange and white cat standing in front of a flat screen TV"
+   },
+   {
+    "index": 418,
+    "image_id": 479248,
+    "file_name": "000000479248.jpg",
+    "supercategory": "electronic",
+    "caption": "A flat screen tv on a wooden tv stand."
+   },
+   {
+    "index": 250,
+    "image_id": 296231,
+    "file_name": "000000296231.jpg",
+    "supercategory": "electronic",
+    "caption": "A television and some books in a room."
+   },
+   {
+    "index": 1,
+    "image_id": 1993,
+    "file_name": "000000001993.jpg",
+    "supercategory": "furniture",
+    "caption": "A bedroom with a bed and small table near by."
+   },
+   {
+    "index": 298,
+    "image_id": 356432,
+    "file_name": "000000356432.jpg",
+    "supercategory": "furniture",
+    "caption": "Picture of living room with modern furniture and decor"
+   },
+   {
+    "index": 334,
+    "image_id": 396580,
+    "file_name": "000000396580.jpg",
+    "supercategory": "vehicle",
+    "caption": "Very artistic photograph of a house, a lake and a wooden boat"
+   },
+   {
+    "index": 133,
+    "image_id": 160772,
+    "file_name": "000000160772.jpg",
+    "supercategory": "vehicle",
+    "caption": "A boat on the water with a lighthouse in the background."
+   },
+   {
+    "index": 424,
+    "image_id": 489014,
+    "file_name": "000000489014.jpg",
+    "supercategory": "vehicle",
+    "caption": "A dog that is standing on the side of a boat."
+   },
+   {
+    "index": 66,
+    "image_id": 78823,
+    "file_name": "000000078823.jpg",
+    "supercategory": "vehicle",
+    "caption": "A dog standing on the back of a brown car."
+   },
+   {
+    "index": 62,
+    "image_id": 76417,
+    "file_name": "000000076417.jpg",
+    "supercategory": "vehicle",
+    "caption": "A dog is sticking it head outside of a car window"
+   },
+   {
+    "index": 125,
+    "image_id": 151962,
+    "file_name": "000000151962.jpg",
+    "supercategory": "vehicle",
+    "caption": "The reflection of a dogs head out of a car window in one of the cars wing mirrors"
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 3,
+  "birth": 0.6578862071037292,
+  "death": 0.7803950309753418,
+  "persistence": 0.12250882387161255,
+  "nodes": [
+   {
+    "index": 321,
+    "image_id": 378284,
+    "file_name": "000000378284.jpg",
+    "supercategory": "furniture",
+    "caption": "A person sits across from a pizza ready to be served."
+   },
+   {
+    "index": 247,
+    "image_id": 294831,
+    "file_name": "000000294831.jpg",
+    "supercategory": "food",
+    "caption": "Two pieces of pizza are served on a plate."
+   },
+   {
+    "index": 145,
+    "image_id": 170595,
+    "file_name": "000000170595.jpg",
+    "supercategory": "furniture",
+    "caption": "A plate with a peanut butter sandwich, ham, and tomatoes."
+   },
+   {
+    "index": 4,
+    "image_id": 2431,
+    "file_name": "000000002431.jpg",
+    "supercategory": "furniture",
+    "caption": "A plate on a wooden table full of bread."
+   },
+   {
+    "index": 0,
+    "image_id": 1425,
+    "file_name": "000000001425.jpg",
+    "supercategory": "food",
+    "caption": "A meal is lying on a plate on a table."
+   },
+   {
+    "index": 421,
+    "image_id": 484978,
+    "file_name": "000000484978.jpg",
+    "supercategory": "furniture",
+    "caption": "A woman sitting at a table while eating food."
+   },
+   {
+    "index": 277,
+    "image_id": 336356,
+    "file_name": "000000336356.jpg",
+    "supercategory": "furniture",
+    "caption": "A beautiful woman sitting at a table with two pizzas."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 4,
+  "birth": 0.7726112008094788,
+  "death": 0.8870384693145752,
+  "persistence": 0.11442726850509644,
+  "nodes": [
+   {
+    "index": 411,
+    "image_id": 472298,
+    "file_name": "000000472298.jpg",
+    "supercategory": "vehicle",
+    "caption": "a man and a woman sitting on a small boat"
+   },
+   {
+    "index": 319,
+    "image_id": 377882,
+    "file_name": "000000377882.jpg",
+    "supercategory": "vehicle",
+    "caption": "Boats docked on land sitting side by side next to a lake."
+   },
+   {
+    "index": 334,
+    "image_id": 396580,
+    "file_name": "000000396580.jpg",
+    "supercategory": "vehicle",
+    "caption": "Very artistic photograph of a house, a lake and a wooden boat"
+   },
+   {
+    "index": 298,
+    "image_id": 356432,
+    "file_name": "000000356432.jpg",
+    "supercategory": "furniture",
+    "caption": "Picture of living room with modern furniture and decor"
+   },
+   {
+    "index": 12,
+    "image_id": 13923,
+    "file_name": "000000013923.jpg",
+    "supercategory": "furniture",
+    "caption": "a room that has some furniture and a table in it"
+   },
+   {
+    "index": 227,
+    "image_id": 275749,
+    "file_name": "000000275749.jpg",
+    "supercategory": "person",
+    "caption": "A group of people standing in a room."
+   },
+   {
+    "index": 242,
+    "image_id": 290248,
+    "file_name": "000000290248.jpg",
+    "supercategory": "person",
+    "caption": "A crowd of people standing in the middle of a street."
+   },
+   {
+    "index": 165,
+    "image_id": 190923,
+    "file_name": "000000190923.jpg",
+    "supercategory": "person",
+    "caption": "An urban street with a streetlight, one way sign, and people walking."
+   },
+   {
+    "index": 249,
+    "image_id": 295809,
+    "file_name": "000000295809.jpg",
+    "supercategory": "vehicle",
+    "caption": "Street sign painted on a road that looks like a bicycle."
+   },
+   {
+    "index": 111,
+    "image_id": 142324,
+    "file_name": "000000142324.jpg",
+    "supercategory": "person",
+    "caption": "A person on a motor bike on a street."
+   },
+   {
+    "index": 397,
+    "image_id": 459634,
+    "file_name": "000000459634.jpg",
+    "supercategory": "vehicle",
+    "caption": "People are riding on motorcycles on a scenic road."
+   },
+   {
+    "index": 175,
+    "image_id": 206487,
+    "file_name": "000000206487.jpg",
+    "supercategory": "vehicle",
+    "caption": "A man riding a motorcycle with a woman on back of it."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 5,
+  "birth": 0.7701960802078247,
+  "death": 0.8845174312591553,
+  "persistence": 0.11432135105133057,
+  "nodes": [
+   {
+    "index": 493,
+    "image_id": 572900,
+    "file_name": "000000572900.jpg",
+    "supercategory": "person",
+    "caption": "A man holding a white frisbee in his right hand."
+   },
+   {
+    "index": 70,
+    "image_id": 82986,
+    "file_name": "000000082986.jpg",
+    "supercategory": "person",
+    "caption": "Two men watch another throw a Frisbee in a field."
+   },
+   {
+    "index": 414,
+    "image_id": 476770,
+    "file_name": "000000476770.jpg",
+    "supercategory": "person",
+    "caption": "A group of men playing a game of baseball on a field."
+   },
+   {
+    "index": 374,
+    "image_id": 438862,
+    "file_name": "000000438862.jpg",
+    "supercategory": "person",
+    "caption": "a group of adults playing soccer on a field"
+   },
+   {
+    "index": 114,
+    "image_id": 143961,
+    "file_name": "000000143961.jpg",
+    "supercategory": "person",
+    "caption": "A group of people standing and sitting on top of a field."
+   },
+   {
+    "index": 242,
+    "image_id": 290248,
+    "file_name": "000000290248.jpg",
+    "supercategory": "person",
+    "caption": "A crowd of people standing in the middle of a street."
+   },
+   {
+    "index": 227,
+    "image_id": 275749,
+    "file_name": "000000275749.jpg",
+    "supercategory": "person",
+    "caption": "A group of people standing in a room."
+   },
+   {
+    "index": 402,
+    "image_id": 465549,
+    "file_name": "000000465549.jpg",
+    "supercategory": "person",
+    "caption": "Two young people standing in a living room holding game controllers."
+   },
+   {
+    "index": 10,
+    "image_id": 10707,
+    "file_name": "000000010707.jpg",
+    "supercategory": "person",
+    "caption": "A man standing in a living room holding a Nintendo Wii game controller."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 6,
+  "birth": 0.6154525279998779,
+  "death": 0.7283130288124084,
+  "persistence": 0.11286050081253052,
+  "nodes": [
+   {
+    "index": 228,
+    "image_id": 276285,
+    "file_name": "000000276285.jpg",
+    "supercategory": "furniture",
+    "caption": "A small pizza in the middle of a table."
+   },
+   {
+    "index": 193,
+    "image_id": 232489,
+    "file_name": "000000232489.jpg",
+    "supercategory": "food",
+    "caption": "A paper plate that has two pieces of pizza on it."
+   },
+   {
+    "index": 353,
+    "image_id": 414638,
+    "file_name": "000000414638.jpg",
+    "supercategory": "furniture",
+    "caption": "A white plate with a sliced up piece of food on top of it."
+   },
+   {
+    "index": 0,
+    "image_id": 1425,
+    "file_name": "000000001425.jpg",
+    "supercategory": "food",
+    "caption": "A meal is lying on a plate on a table."
+   },
+   {
+    "index": 214,
+    "image_id": 255912,
+    "file_name": "000000255912.jpg",
+    "supercategory": "furniture",
+    "caption": "Two plates full of food sitting on a table next to a bottle."
+   },
+   {
+    "index": 83,
+    "image_id": 99039,
+    "file_name": "000000099039.jpg",
+    "supercategory": "kitchen",
+    "caption": "Plates of food and glasses of wine sitting on a table"
+   },
+   {
+    "index": 43,
+    "image_id": 47112,
+    "file_name": "000000047112.jpg",
+    "supercategory": "food",
+    "caption": "A dining table has a large pizza and wine glasses."
+   }
+  ]
+ },
+ {
+  "space": "M",
+  "rank": 7,
+  "birth": 0.7818915843963623,
+  "death": 0.8944840431213379,
+  "persistence": 0.11259245872497559,
+  "nodes": [
+   {
+    "index": 445,
+    "image_id": 514586,
+    "file_name": "000000514586.jpg",
+    "supercategory": "person",
+    "caption": "A boy prepares to swing a baseball bat."
+   },
+   {
+    "index": 81,
+    "image_id": 96427,
+    "file_name": "000000096427.jpg",
+    "supercategory": "person",
+    "caption": "A young boy holding a tennis racquet on a court."
+   },
+   {
+    "index": 30,
+    "image_id": 35279,
+    "file_name": "000000035279.jpg",
+    "supercategory": "electronic",
+    "caption": "there is a tennis racket and a laptop on the floor"
+   },
+   {
+    "index": 27,
+    "image_id": 32610,
+    "file_name": "000000032610.jpg",
+    "supercategory": "electronic",
+    "caption": "a desk top with a bunch of electronics on it"
+   },
+   {
+    "index": 327,
+    "image_id": 384661,
+    "file_name": "000000384661.jpg",
+    "supercategory": "appliance",
+    "caption": "An oven with a stove, pots and utensils, and a refrigerator next to it."
+   },
+   {
+    "index": 145,
+    "image_id": 170595,
+    "file_name": "000000170595.jpg",
+    "supercategory": "furniture",
+    "caption": "A plate with a peanut butter sandwich, ham, and tomatoes."
+   },
+   {
+    "index": 178,
+    "image_id": 212166,
+    "file_name": "000000212166.jpg",
+    "supercategory": "person",
+    "caption": "A child with a messy face eating a plate of food with hands"
+   },
+   {
+    "index": 162,
+    "image_id": 188592,
+    "file_name": "000000188592.jpg",
+    "supercategory": "person",
+    "caption": "A child in green pants is eating an apple."
+   },
+   {
+    "index": 301,
+    "image_id": 359833,
+    "file_name": "000000359833.jpg",
+    "supercategory": "food",
+    "caption": "A young boy reaching up to grab a red apple."
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 0,
+  "birth": 0.7853631377220154,
+  "death": 0.9021585583686829,
+  "persistence": 0.11679542064666748,
+  "nodes": [
+   {
+    "index": 462,
+    "image_id": 533816,
+    "file_name": "000000533816.jpg",
+    "supercategory": "person",
+    "caption": "A couple of women standing on a tennis court around a man."
+   },
+   {
+    "index": 281,
+    "image_id": 343218,
+    "file_name": "000000343218.jpg",
+    "supercategory": "vehicle",
+    "caption": "a man with a tennis racket gets ready to swing his racket"
+   },
+   {
+    "index": 188,
+    "image_id": 229601,
+    "file_name": "000000229601.jpg",
+    "supercategory": "person",
+    "caption": "A baseball player who is running on a baseball field."
+   },
+   {
+    "index": 414,
+    "image_id": 476770,
+    "file_name": "000000476770.jpg",
+    "supercategory": "person",
+    "caption": "A group of men playing a game of baseball on a field."
+   },
+   {
+    "index": 366,
+    "image_id": 431545,
+    "file_name": "000000431545.jpg",
+    "supercategory": "person",
+    "caption": "Baseball player runs toward base while others stand around"
+   },
+   {
+    "index": 123,
+    "image_id": 151480,
+    "file_name": "000000151480.jpg",
+    "supercategory": "person",
+    "caption": "A group of baseball players that are walking in the outfield."
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 1,
+  "birth": 0.7099989056587219,
+  "death": 0.8190996050834656,
+  "persistence": 0.10910069942474365,
+  "nodes": [
+   {
+    "index": 350,
+    "image_id": 410934,
+    "file_name": "000000410934.jpg",
+    "supercategory": "food",
+    "caption": "A broccoli plant has very large leaves."
+   },
+   {
+    "index": 184,
+    "image_id": 223090,
+    "file_name": "000000223090.jpg",
+    "supercategory": "kitchen",
+    "caption": "A white plate topped with dicked up lettuce next to carrots."
+   },
+   {
+    "index": 333,
+    "image_id": 393838,
+    "file_name": "000000393838.jpg",
+    "supercategory": "appliance",
+    "caption": "A pot full of vegetables and ready to be cooked."
+   },
+   {
+    "index": 362,
+    "image_id": 426253,
+    "file_name": "000000426253.jpg",
+    "supercategory": "appliance",
+    "caption": "A plate of food being heated in a microwave."
+   },
+   {
+    "index": 151,
+    "image_id": 177935,
+    "file_name": "000000177935.jpg",
+    "supercategory": "appliance",
+    "caption": "A large white kitchen range with gold towels on the front."
+   },
+   {
+    "index": 392,
+    "image_id": 453302,
+    "file_name": "000000453302.jpg",
+    "supercategory": "appliance",
+    "caption": "A kitchen that has a tile floor, a refrigerator, a microwave, and a toaster."
+   },
+   {
+    "index": 400,
+    "image_id": 462629,
+    "file_name": "000000462629.jpg",
+    "supercategory": "appliance",
+    "caption": "A number of vintage refrigerators and freezers sitting outdoors."
+   },
+   {
+    "index": 355,
+    "image_id": 416170,
+    "file_name": "000000416170.jpg",
+    "supercategory": "animal",
+    "caption": "A cat sitting in behind a window looking out."
+   },
+   {
+    "index": 17,
+    "image_id": 20107,
+    "file_name": "000000020107.jpg",
+    "supercategory": "outdoor",
+    "caption": "The fire hydrant has some writing on its side."
+   },
+   {
+    "index": 72,
+    "image_id": 87875,
+    "file_name": "000000087875.jpg",
+    "supercategory": "outdoor",
+    "caption": "Their is a hadron and their in this lot,"
+   },
+   {
+    "index": 221,
+    "image_id": 269314,
+    "file_name": "000000269314.jpg",
+    "supercategory": "food",
+    "caption": "A cat sitting on top of a banana tree."
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 2,
+  "birth": 0.7112258672714233,
+  "death": 0.8086182475090027,
+  "persistence": 0.09739238023757935,
+  "nodes": [
+   {
+    "index": 422,
+    "image_id": 486040,
+    "file_name": "000000486040.jpg",
+    "supercategory": "electronic",
+    "caption": "Two desktop computers sitting on top of a desk."
+   },
+   {
+    "index": 351,
+    "image_id": 413247,
+    "file_name": "000000413247.jpg",
+    "supercategory": "electronic",
+    "caption": "A laptop and a computer mouse on a desk."
+   },
+   {
+    "index": 64,
+    "image_id": 78420,
+    "file_name": "000000078420.jpg",
+    "supercategory": "electronic",
+    "caption": "A brown and black cat laying on laptop next to a chair."
+   },
+   {
+    "index": 95,
+    "image_id": 116825,
+    "file_name": "000000116825.jpg",
+    "supercategory": "animal",
+    "caption": "A cat leans over a desk and paws at an army knife."
+   },
+   {
+    "index": 46,
+    "image_id": 49810,
+    "file_name": "000000049810.jpg",
+    "supercategory": "animal",
+    "caption": "A little cat looking at itself in a mirror."
+   },
+   {
+    "index": 413,
+    "image_id": 475904,
+    "file_name": "000000475904.jpg",
+    "supercategory": "vehicle",
+    "caption": "A swan in the water near a boat tied to a dock."
+   },
+   {
+    "index": 470,
+    "image_id": 544811,
+    "file_name": "000000544811.jpg",
+    "supercategory": "animal",
+    "caption": "Two birds flying in the sky over a lake"
+   },
+   {
+    "index": 44,
+    "image_id": 48555,
+    "file_name": "000000048555.jpg",
+    "supercategory": "animal",
+    "caption": "A group of people on horses racing together."
+   },
+   {
+    "index": 241,
+    "image_id": 289960,
+    "file_name": "000000289960.jpg",
+    "supercategory": "sports",
+    "caption": "A person standing on top of a beach flying a kite."
+   },
+   {
+    "index": 332,
+    "image_id": 389532,
+    "file_name": "000000389532.jpg",
+    "supercategory": "person",
+    "caption": "silohette of a man against the whiteness of the sky surrounding him"
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 3,
+  "birth": 0.7191177010536194,
+  "death": 0.8162285685539246,
+  "persistence": 0.09711086750030518,
+  "nodes": [
+   {
+    "index": 160,
+    "image_id": 186873,
+    "file_name": "000000186873.jpg",
+    "supercategory": "vehicle",
+    "caption": "Large canoe with many people on lake with trees lining shore."
+   },
+   {
+    "index": 424,
+    "image_id": 489014,
+    "file_name": "000000489014.jpg",
+    "supercategory": "vehicle",
+    "caption": "A dog that is standing on the side of a boat."
+   },
+   {
+    "index": 379,
+    "image_id": 442822,
+    "file_name": "000000442822.jpg",
+    "supercategory": "vehicle",
+    "caption": "Several rows of boats docked on a body of water."
+   },
+   {
+    "index": 93,
+    "image_id": 113051,
+    "file_name": "000000113051.jpg",
+    "supercategory": "vehicle",
+    "caption": "A boat traveling into a water filled tunnel."
+   },
+   {
+    "index": 413,
+    "image_id": 475904,
+    "file_name": "000000475904.jpg",
+    "supercategory": "vehicle",
+    "caption": "A swan in the water near a boat tied to a dock."
+   },
+   {
+    "index": 150,
+    "image_id": 177539,
+    "file_name": "000000177539.jpg",
+    "supercategory": "sports",
+    "caption": "A man in striped shorts leaning against a board on a beach."
+   },
+   {
+    "index": 2,
+    "image_id": 2261,
+    "file_name": "000000002261.jpg",
+    "supercategory": "person",
+    "caption": "A man on a blue raft attempting to catch a ride on a large wave."
+   },
+   {
+    "index": 464,
+    "image_id": 535858,
+    "file_name": "000000535858.jpg",
+    "supercategory": "person",
+    "caption": "A woman trying to catch a wave on her surfboard."
+   },
+   {
+    "index": 101,
+    "image_id": 128675,
+    "file_name": "000000128675.jpg",
+    "supercategory": "sports",
+    "caption": "A man holding one water ski at the lake."
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 4,
+  "birth": 0.7269675731658936,
+  "death": 0.8160804510116577,
+  "persistence": 0.08911287784576416,
+  "nodes": [
+   {
+    "index": 469,
+    "image_id": 543043,
+    "file_name": "000000543043.jpg",
+    "supercategory": "vehicle",
+    "caption": "There is a red car parked next to an old bus."
+   },
+   {
+    "index": 437,
+    "image_id": 509008,
+    "file_name": "000000509008.jpg",
+    "supercategory": "vehicle",
+    "caption": "a lime and green bus parked on a grass field parking lot."
+   },
+   {
+    "index": 312,
+    "image_id": 372317,
+    "file_name": "000000372317.jpg",
+    "supercategory": "vehicle",
+    "caption": "A vintage red tour bus parked on the side of the street."
+   },
+   {
+    "index": 24,
+    "image_id": 27768,
+    "file_name": "000000027768.jpg",
+    "supercategory": "vehicle",
+    "caption": "A bus which is part of the Metropolitan Transit System."
+   },
+   {
+    "index": 262,
+    "image_id": 313182,
+    "file_name": "000000313182.jpg",
+    "supercategory": "vehicle",
+    "caption": "A purple and white bus driving down a street."
+   },
+   {
+    "index": 274,
+    "image_id": 333402,
+    "file_name": "000000333402.jpg",
+    "supercategory": "vehicle",
+    "caption": "A man standing in front of the open door of a bus."
+   },
+   {
+    "index": 194,
+    "image_id": 232538,
+    "file_name": "000000232538.jpg",
+    "supercategory": "vehicle",
+    "caption": "A yellow and blue train is next to an overhang."
+   },
+   {
+    "index": 104,
+    "image_id": 130566,
+    "file_name": "000000130566.jpg",
+    "supercategory": "vehicle",
+    "caption": "A yellow train on the tracks with several cars"
+   },
+   {
+    "index": 323,
+    "image_id": 379800,
+    "file_name": "000000379800.jpg",
+    "supercategory": "vehicle",
+    "caption": "An orange train engine moves down the track with one train car behind it."
+   },
+   {
+    "index": 308,
+    "image_id": 368038,
+    "file_name": "000000368038.jpg",
+    "supercategory": "vehicle",
+    "caption": "A colorful train sits on the tracks in the sunshine."
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 5,
+  "birth": 0.6972727179527283,
+  "death": 0.7860938310623169,
+  "persistence": 0.08882111310958862,
+  "nodes": [
+   {
+    "index": 342,
+    "image_id": 403353,
+    "file_name": "000000403353.jpg",
+    "supercategory": "furniture",
+    "caption": "A lamp sitting next to a small bed with a book on top of it."
+   },
+   {
+    "index": 53,
+    "image_id": 63602,
+    "file_name": "000000063602.jpg",
+    "supercategory": "electronic",
+    "caption": "A laptop computer sitting on top of a white desk."
+   },
+   {
+    "index": 351,
+    "image_id": 413247,
+    "file_name": "000000413247.jpg",
+    "supercategory": "electronic",
+    "caption": "A laptop and a computer mouse on a desk."
+   },
+   {
+    "index": 88,
+    "image_id": 106389,
+    "file_name": "000000106389.jpg",
+    "supercategory": "furniture",
+    "caption": "A tabby cat siting on an orange chair"
+   },
+   {
+    "index": 13,
+    "image_id": 14007,
+    "file_name": "000000014007.jpg",
+    "supercategory": "appliance",
+    "caption": "A cat stands on top of a blue electric device."
+   },
+   {
+    "index": 46,
+    "image_id": 49810,
+    "file_name": "000000049810.jpg",
+    "supercategory": "animal",
+    "caption": "A little cat looking at itself in a mirror."
+   },
+   {
+    "index": 355,
+    "image_id": 416170,
+    "file_name": "000000416170.jpg",
+    "supercategory": "animal",
+    "caption": "A cat sitting in behind a window looking out."
+   },
+   {
+    "index": 400,
+    "image_id": 462629,
+    "file_name": "000000462629.jpg",
+    "supercategory": "appliance",
+    "caption": "A number of vintage refrigerators and freezers sitting outdoors."
+   },
+   {
+    "index": 392,
+    "image_id": 453302,
+    "file_name": "000000453302.jpg",
+    "supercategory": "appliance",
+    "caption": "A kitchen that has a tile floor, a refrigerator, a microwave, and a toaster."
+   },
+   {
+    "index": 151,
+    "image_id": 177935,
+    "file_name": "000000177935.jpg",
+    "supercategory": "appliance",
+    "caption": "A large white kitchen range with gold towels on the front."
+   },
+   {
+    "index": 258,
+    "image_id": 308466,
+    "file_name": "000000308466.jpg",
+    "supercategory": "furniture",
+    "caption": "A bathroom containing a toilet, sink and bathtub with shower, with no accessories."
+   },
+   {
+    "index": 179,
+    "image_id": 213422,
+    "file_name": "000000213422.jpg",
+    "supercategory": "furniture",
+    "caption": "The bed and desk in a modern hotel room"
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 6,
+  "birth": 0.8461505770683289,
+  "death": 0.9305710792541504,
+  "persistence": 0.08442050218582153,
+  "nodes": [
+   {
+    "index": 475,
+    "image_id": 552775,
+    "file_name": "000000552775.jpg",
+    "supercategory": "appliance",
+    "caption": "A man pokes his head in front of an oven open to baking cookies."
+   },
+   {
+    "index": 90,
+    "image_id": 109916,
+    "file_name": "000000109916.jpg",
+    "supercategory": "kitchen",
+    "caption": "Twp cake pans sitting and cooling on the stove"
+   },
+   {
+    "index": 6,
+    "image_id": 3845,
+    "file_name": "000000003845.jpg",
+    "supercategory": "furniture",
+    "caption": "a chicken meal with carrots broccoli and rice"
+   },
+   {
+    "index": 266,
+    "image_id": 320664,
+    "file_name": "000000320664.jpg",
+    "supercategory": "furniture",
+    "caption": "A hot dog is on a plate with macaroni and cheese."
+   },
+   {
+    "index": 358,
+    "image_id": 419312,
+    "file_name": "000000419312.jpg",
+    "supercategory": "furniture",
+    "caption": "Full course dinner served on large plate including drinks and dessert."
+   }
+  ]
+ },
+ {
+  "space": "Ci",
+  "rank": 7,
+  "birth": 0.7675653696060181,
+  "death": 0.8517505526542664,
+  "persistence": 0.08418518304824829,
+  "nodes": [
+   {
+    "index": 225,
+    "image_id": 272566,
+    "file_name": "000000272566.jpg",
+    "supercategory": "food",
+    "caption": "A man and young girl surrounded by various fruits."
+   },
+   {
+    "index": 111,
+    "image_id": 142324,
+    "file_name": "000000142324.jpg",
+    "supercategory": "person",
+    "caption": "A person on a motor bike on a street."
+   },
+   {
+    "index": 276,
+    "image_id": 336232,
+    "file_name": "000000336232.jpg",
+    "supercategory": "vehicle",
+    "caption": "A city street filled with lots of traffic and people."
+   },
+   {
+    "index": 128,
+    "image_id": 155451,
+    "file_name": "000000155451.jpg",
+    "supercategory": "outdoor",
+    "caption": "a green traffic light a street some buildings and some other lights"
+   },
+   {
+    "index": 355,
+    "image_id": 416170,
+    "file_name": "000000416170.jpg",
+    "supercategory": "animal",
+    "caption": "A cat sitting in behind a window looking out."
+   },
+   {
+    "index": 221,
+    "image_id": 269314,
+    "file_name": "000000269314.jpg",
+    "supercategory": "food",
+    "caption": "A cat sitting on top of a banana tree."
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 0,
+  "birth": 0.6691527962684631,
+  "death": 0.7765442728996277,
+  "persistence": 0.10739147663116455,
+  "nodes": [
+   {
+    "index": 280,
+    "image_id": 343149,
+    "file_name": "000000343149.jpg",
+    "supercategory": "person",
+    "caption": "People stand outside of a series of stores."
+   },
+   {
+    "index": 57,
+    "image_id": 67213,
+    "file_name": "000000067213.jpg",
+    "supercategory": "vehicle",
+    "caption": "A lot of people that are looking at a pool."
+   },
+   {
+    "index": 61,
+    "image_id": 75612,
+    "file_name": "000000075612.jpg",
+    "supercategory": "person",
+    "caption": "Small group with hand held video controllers interacting with out of frame screen."
+   },
+   {
+    "index": 246,
+    "image_id": 293625,
+    "file_name": "000000293625.jpg",
+    "supercategory": "person",
+    "caption": "The women are playing a video game together."
+   },
+   {
+    "index": 383,
+    "image_id": 445792,
+    "file_name": "000000445792.jpg",
+    "supercategory": "person",
+    "caption": "there is a woman sitting on a couch playing a video game"
+   },
+   {
+    "index": 96,
+    "image_id": 117197,
+    "file_name": "000000117197.jpg",
+    "supercategory": "person",
+    "caption": "a lady on her phone sitting on a curb"
+   },
+   {
+    "index": 86,
+    "image_id": 100624,
+    "file_name": "000000100624.jpg",
+    "supercategory": "person",
+    "caption": "A woman walking down a street talking on a cell phone."
+   },
+   {
+    "index": 268,
+    "image_id": 322610,
+    "file_name": "000000322610.jpg",
+    "supercategory": "person",
+    "caption": "A woman walking past a shop filled with merchandise."
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 1,
+  "birth": 0.7039329409599304,
+  "death": 0.8067131638526917,
+  "persistence": 0.10278022289276123,
+  "nodes": [
+   {
+    "index": 250,
+    "image_id": 296231,
+    "file_name": "000000296231.jpg",
+    "supercategory": "electronic",
+    "caption": "A television and some books in a room."
+   },
+   {
+    "index": 203,
+    "image_id": 240940,
+    "file_name": "000000240940.jpg",
+    "supercategory": "electronic",
+    "caption": "A cat sitting on the floor watching television."
+   },
+   {
+    "index": 355,
+    "image_id": 416170,
+    "file_name": "000000416170.jpg",
+    "supercategory": "animal",
+    "caption": "A cat sitting in behind a window looking out."
+   },
+   {
+    "index": 46,
+    "image_id": 49810,
+    "file_name": "000000049810.jpg",
+    "supercategory": "animal",
+    "caption": "A little cat looking at itself in a mirror."
+   },
+   {
+    "index": 201,
+    "image_id": 239041,
+    "file_name": "000000239041.jpg",
+    "supercategory": "appliance",
+    "caption": "A television is reflected from a bathroom mirror."
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 2,
+  "birth": 0.7982123494148254,
+  "death": 0.8976202607154846,
+  "persistence": 0.09940791130065918,
+  "nodes": [
+   {
+    "index": 320,
+    "image_id": 377946,
+    "file_name": "000000377946.jpg",
+    "supercategory": "vehicle",
+    "caption": "A yellow food truck parked close to a car"
+   },
+   {
+    "index": 103,
+    "image_id": 129135,
+    "file_name": "000000129135.jpg",
+    "supercategory": "vehicle",
+    "caption": "Yellow Train stopped at the station in front of a bench."
+   },
+   {
+    "index": 24,
+    "image_id": 27768,
+    "file_name": "000000027768.jpg",
+    "supercategory": "vehicle",
+    "caption": "A bus which is part of the Metropolitan Transit System."
+   },
+   {
+    "index": 482,
+    "image_id": 563702,
+    "file_name": "000000563702.jpg",
+    "supercategory": "vehicle",
+    "caption": "A fire fire truck parked in a parking lot."
+   },
+   {
+    "index": 108,
+    "image_id": 138550,
+    "file_name": "000000138550.jpg",
+    "supercategory": "furniture",
+    "caption": "AN IMAGE OF A FIRED HYDRANT ON THE STREET"
+   },
+   {
+    "index": 245,
+    "image_id": 293474,
+    "file_name": "000000293474.jpg",
+    "supercategory": "outdoor",
+    "caption": "a yellow and black fire hydrant on the sidewalk"
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 3,
+  "birth": 0.7353348731994629,
+  "death": 0.8330248594284058,
+  "persistence": 0.09768998622894287,
+  "nodes": [
+   {
+    "index": 241,
+    "image_id": 289960,
+    "file_name": "000000289960.jpg",
+    "supercategory": "sports",
+    "caption": "A person standing on top of a beach flying a kite."
+   },
+   {
+    "index": 22,
+    "image_id": 24027,
+    "file_name": "000000024027.jpg",
+    "supercategory": "sports",
+    "caption": "A kite flying over a city park on a windy day."
+   },
+   {
+    "index": 343,
+    "image_id": 405279,
+    "file_name": "000000405279.jpg",
+    "supercategory": "sports",
+    "caption": "Kites are flying in the sky over the water at a park."
+   },
+   {
+    "index": 470,
+    "image_id": 544811,
+    "file_name": "000000544811.jpg",
+    "supercategory": "animal",
+    "caption": "Two birds flying in the sky over a lake"
+   },
+   {
+    "index": 260,
+    "image_id": 309452,
+    "file_name": "000000309452.jpg",
+    "supercategory": "animal",
+    "caption": "The bird has a black head and yellow feathers."
+   },
+   {
+    "index": 248,
+    "image_id": 295316,
+    "file_name": "000000295316.jpg",
+    "supercategory": "person",
+    "caption": "some people are riding surfboards on a wave"
+   },
+   {
+    "index": 244,
+    "image_id": 292415,
+    "file_name": "000000292415.jpg",
+    "supercategory": "person",
+    "caption": "A person on a skateboard on a skate ramp."
+   },
+   {
+    "index": 5,
+    "image_id": 2532,
+    "file_name": "000000002532.jpg",
+    "supercategory": "person",
+    "caption": "A person standing on top of a ski covered slope."
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 4,
+  "birth": 0.8712617754936218,
+  "death": 0.9681167006492615,
+  "persistence": 0.09685492515563965,
+  "nodes": [
+   {
+    "index": 460,
+    "image_id": 530099,
+    "file_name": "000000530099.jpg",
+    "supercategory": "vehicle",
+    "caption": "A orange calico cat on top of a vehicle."
+   },
+   {
+    "index": 66,
+    "image_id": 78823,
+    "file_name": "000000078823.jpg",
+    "supercategory": "vehicle",
+    "caption": "A dog standing on the back of a brown car."
+   },
+   {
+    "index": 24,
+    "image_id": 27768,
+    "file_name": "000000027768.jpg",
+    "supercategory": "vehicle",
+    "caption": "A bus which is part of the Metropolitan Transit System."
+   },
+   {
+    "index": 203,
+    "image_id": 240940,
+    "file_name": "000000240940.jpg",
+    "supercategory": "electronic",
+    "caption": "A cat sitting on the floor watching television."
+   },
+   {
+    "index": 23,
+    "image_id": 25560,
+    "file_name": "000000025560.jpg",
+    "supercategory": "electronic",
+    "caption": "An orange and white cat standing in front of a flat screen TV"
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 5,
+  "birth": 0.645013689994812,
+  "death": 0.7415729761123657,
+  "persistence": 0.09655928611755371,
+  "nodes": [
+   {
+    "index": 123,
+    "image_id": 151480,
+    "file_name": "000000151480.jpg",
+    "supercategory": "person",
+    "caption": "A group of baseball players that are walking in the outfield."
+   },
+   {
+    "index": 188,
+    "image_id": 229601,
+    "file_name": "000000229601.jpg",
+    "supercategory": "person",
+    "caption": "A baseball player who is running on a baseball field."
+   },
+   {
+    "index": 167,
+    "image_id": 192670,
+    "file_name": "000000192670.jpg",
+    "supercategory": "person",
+    "caption": "A little league baseball player hits a ball."
+   },
+   {
+    "index": 199,
+    "image_id": 238013,
+    "file_name": "000000238013.jpg",
+    "supercategory": "person",
+    "caption": "A man is playing tennis, the ball is coming toward him."
+   },
+   {
+    "index": 74,
+    "image_id": 88485,
+    "file_name": "000000088485.jpg",
+    "supercategory": "person",
+    "caption": "The young man is outside playing a game of Frisbee."
+   },
+   {
+    "index": 161,
+    "image_id": 187585,
+    "file_name": "000000187585.jpg",
+    "supercategory": "person",
+    "caption": "a young man is on his skateboard doing a trick"
+   },
+   {
+    "index": 102,
+    "image_id": 128699,
+    "file_name": "000000128699.jpg",
+    "supercategory": "person",
+    "caption": "A man that has a skateboard in the air."
+   },
+   {
+    "index": 248,
+    "image_id": 295316,
+    "file_name": "000000295316.jpg",
+    "supercategory": "person",
+    "caption": "some people are riding surfboards on a wave"
+   },
+   {
+    "index": 454,
+    "image_id": 521956,
+    "file_name": "000000521956.jpg",
+    "supercategory": "person",
+    "caption": "I am unable to see an image above."
+   },
+   {
+    "index": 376,
+    "image_id": 440617,
+    "file_name": "000000440617.jpg",
+    "supercategory": "vehicle",
+    "caption": "an image of a bus that is going down the tracks"
+   },
+   {
+    "index": 380,
+    "image_id": 443498,
+    "file_name": "000000443498.jpg",
+    "supercategory": "vehicle",
+    "caption": "A large city bus driving down a street."
+   },
+   {
+    "index": 231,
+    "image_id": 280710,
+    "file_name": "000000280710.jpg",
+    "supercategory": "person",
+    "caption": "A group of people walking down a city street near a bus."
+   },
+   {
+    "index": 122,
+    "image_id": 150265,
+    "file_name": "000000150265.jpg",
+    "supercategory": "person",
+    "caption": "A group of people walking down a sidewalk."
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 6,
+  "birth": 0.6981433033943176,
+  "death": 0.7933311462402344,
+  "persistence": 0.09518784284591675,
+  "nodes": [
+   {
+    "index": 411,
+    "image_id": 472298,
+    "file_name": "000000472298.jpg",
+    "supercategory": "vehicle",
+    "caption": "a man and a woman sitting on a small boat"
+   },
+   {
+    "index": 175,
+    "image_id": 206487,
+    "file_name": "000000206487.jpg",
+    "supercategory": "vehicle",
+    "caption": "A man riding a motorcycle with a woman on back of it."
+   },
+   {
+    "index": 397,
+    "image_id": 459634,
+    "file_name": "000000459634.jpg",
+    "supercategory": "vehicle",
+    "caption": "People are riding on motorcycles on a scenic road."
+   },
+   {
+    "index": 112,
+    "image_id": 142472,
+    "file_name": "000000142472.jpg",
+    "supercategory": "vehicle",
+    "caption": "A city filled with lots of vehicles and pedestrian traffic."
+   },
+   {
+    "index": 492,
+    "image_id": 571313,
+    "file_name": "000000571313.jpg",
+    "supercategory": "furniture",
+    "caption": "A small room with different types of furniture and appliances that it makes it hard to tell what type of room it is."
+   },
+   {
+    "index": 1,
+    "image_id": 1993,
+    "file_name": "000000001993.jpg",
+    "supercategory": "furniture",
+    "caption": "A bedroom with a bed and small table near by."
+   },
+   {
+    "index": 285,
+    "image_id": 345385,
+    "file_name": "000000345385.jpg",
+    "supercategory": "person",
+    "caption": "Young couple happily snuggling on their bed together"
+   }
+  ]
+ },
+ {
+  "space": "Ct",
+  "rank": 7,
+  "birth": 0.7985610365867615,
+  "death": 0.8907591104507446,
+  "persistence": 0.09219807386398315,
+  "nodes": [
+   {
+    "index": 341,
+    "image_id": 402774,
+    "file_name": "000000402774.jpg",
+    "supercategory": "person",
+    "caption": "A woman holding an umbrella while walking in the rain."
+   },
+   {
+    "index": 86,
+    "image_id": 100624,
+    "file_name": "000000100624.jpg",
+    "supercategory": "person",
+    "caption": "A woman walking down a street talking on a cell phone."
+   },
+   {
+    "index": 111,
+    "image_id": 142324,
+    "file_name": "000000142324.jpg",
+    "supercategory": "person",
+    "caption": "A person on a motor bike on a street."
+   },
+   {
+    "index": 175,
+    "image_id": 206487,
+    "file_name": "000000206487.jpg",
+    "supercategory": "vehicle",
+    "caption": "A man riding a motorcycle with a woman on back of it."
+   },
+   {
+    "index": 411,
+    "image_id": 472298,
+    "file_name": "000000472298.jpg",
+    "supercategory": "vehicle",
+    "caption": "a man and a woman sitting on a small boat"
+   },
+   {
+    "index": 157,
+    "image_id": 181421,
+    "file_name": "000000181421.jpg",
+    "supercategory": "vehicle",
+    "caption": "Three people in a boat with an umbrella in the rain"
+   }
+  ]
+ }
+]

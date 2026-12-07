@@ -1,0 +1,18 @@
+{
+  "device": "mps",
+  "python": "3.12.10",
+  "torch": "2.15.0",
+  "image_seconds": 45.3,
+  "text_seconds": 20.9,
+  "img_shape": [
+    5000,
+    2048
+  ],
+  "txt_shape": [
+    5000,
+    5,
+    384
+  ],
+  "img_feature_min": 0.0,
+  "img_feature_frac_zero": 0.5185798828125
+}
